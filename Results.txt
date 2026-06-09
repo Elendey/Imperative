@@ -1,0 +1,43 @@
+Граф		Эвристика		Ширина	Fill-in	Время(мс)
+
+	Вершин: 100	Рёбер: 180
+test_graph.gr	Minimum Degree		13	376	0.00
+test_graph.gr	MCS			10	729	0.00
+test_graph.gr	Nested Dissection	16	476	0.00
+test_graph.gr	Minimum Fill-In		13	355	2.00
+test_graph.gr	Гибрид ND+MCS		16	609	0.00
+
+	Вершин: 20	Рёбер: 19
+tree_20.gr	Minimum Degree		1	0	0.00
+tree_20.gr	MCS			1	0	0.00
+tree_20.gr	Nested Dissection	7	28	0.00
+tree_20.gr	Minimum Fill-In		1	0	0.00
+tree_20.gr	Гибрид ND+MCS		1	0	0.00
+
+	Вершин: 144	Рёбер: 264	
+grid_12x12.gr	Minimum Degree		16	618	1.00
+grid_12x12.gr	MCS			12	1331	0.00
+grid_12x12.gr	Nested Dissection	20	808	0.00
+grid_12x12.gr	Minimum Fill-In		16	604	6.00
+grid_12x12.gr	Гибрид ND+MCS		20	908	0.00
+
+	Вершин: 50 	Рёбер: 320
+random_50.gr	Minimum Degree		28	369	0.00
+random_50.gr	MCS			32	521	0.00
+random_50.gr	Nested Dissection	33 	536	0.00	
+random_50.gr	Minimum Fill-In		27	368	11.00
+random_50.gr	Гибрид ND+MCS		35	595	0.00
+
+	Вершин: 15	Рёбер: 105
+clique_15.gr	Minimum Degree		14	0 	0.00
+clique_15.gr	MCS			14	0 	0.00
+clique_15.gr	Nested Dissection	14	0 	0.00
+clique_15.gr	Minimum Fill-In		14	0 	1.00
+clique_15.gr	Гибрид ND+MCS		14	0 	0.00
+
+	Вершин: 30	Рёбер: 30
+cycle_30.gr	Minimum Degree		2 	27	0.00
+cycle_30.gr	MCS			2	27	0.00
+cycle_30.gr	Nested Dissection	2	27	0.00
+cycle_30.gr	Minimum Fill-In		2	27	0.00
+cycle_30.gr	Гибрид ND+MCS		2	27	0.00
